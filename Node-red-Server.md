@@ -16,7 +16,7 @@
 C:\Users\USERNAME> node-red
 ```
 
-2. W8 while node-red starts
+2. w8 while node-red starts
 
 *in terminal:*
 ```
