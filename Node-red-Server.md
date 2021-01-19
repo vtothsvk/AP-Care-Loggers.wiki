@@ -68,7 +68,7 @@ file using your chosen key the next time you deploy a change.
 
 ![Image of Click select file](https://raw.githubusercontent.com/vtothsvk/espPost/main/images/click_select.png)
 
-![Image of Select file](https://raw.githubusercontent.com/vtothsvk/espPost/main/images/select_file.png)
+![Image of Select file](https://i.ibb.co/hXbCCq5/flowjson.png)
 
 ![Image of Import flow](https://raw.githubusercontent.com/vtothsvk/espPost/main/images/import_file.png)
 
