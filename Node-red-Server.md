@@ -11,14 +11,14 @@
 ## Running the Sensory Test Server
 1. run node-red using the `node-red` command
 
-*in terminal*
+*in terminal:*
 ```
 C:\Users\USERNAME> node-red
 ```
 
 2. W8 while node-red starts
 
-*in terminal*
+*in terminal:*
 ```
 C:\Users\epic_>node-red
 20 Nov 00:24:59 - [info]
