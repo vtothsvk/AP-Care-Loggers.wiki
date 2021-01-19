@@ -1,6 +1,6 @@
 ## Setup
 
-**Requirements**
+## Requirements
 
 1. [Node.js](https://nodejs.org/en/)
 
@@ -8,7 +8,7 @@
 
 3. [install node-red dashboard](https://flows.nodered.org/node/node-red-dashboard)
 
-## Postup
+## Running the Sensory Test Server
 1. run node-red using the `node-red` command
 
 *in terminal*
